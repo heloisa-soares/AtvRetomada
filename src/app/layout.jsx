@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Importador EUA",
-  description: "Itens importados do Estados Unidos",
+  title: "ConnectGlobal",
+  description: "Logística Internacional",
 };
 
 export default function RootLayout({ children }) {
